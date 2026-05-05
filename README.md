@@ -20,7 +20,9 @@ La mini aplicación consolida los siguientes temas del temario oficial:
 npm install
 ```
 3. Arrancar el servidor
+```bash
 node app.js
+```
 4. Acceder al panel desde el navegador web en:
 http://localhost:3000
 
