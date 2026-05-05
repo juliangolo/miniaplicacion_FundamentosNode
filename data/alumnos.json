@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Julián",
+    "perfil": "Estudiante"
+  },
+  {
+    "nombre": "Cristina",
+    "perfil": "Gestión ",
+    "id": 2
+  },
+  {
+    "nombre": "Alejandro",
+    "perfil": "Estudiante",
+    "id": 3
+  }
+]

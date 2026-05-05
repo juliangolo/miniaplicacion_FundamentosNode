@@ -1,0 +1,30 @@
+doctype html 
+html(lang='es')
+  head 
+    title Plataforma UNED v1.0 
+    style.  
+      body { font-family: system-ui; max-width: 600px; margin: auto; padding: 20px; }  
+      .caja { background: #f0f0f0; padding: 15px; border-radius: 8px; margin-top: 20px; } 
+      input, button { margin: 5px 0; padding: 8px; width: 100%; box-sizing: border-box; } 
+
+
+    body 
+      h1 Panel de Control 
+
+      div.caja 
+        h3 Matricular Nuevo Estudiante 
+        form(action='/api/estudiantes' method='POST')
+          label(for='nombre') Nombre del Alumno:
+          input(type='text' name='nombre' required)
+
+          label(for='perfil') Perfil del Alumno: 
+          input(type='text' name='perfil' required)
+
+          button(type='submit') Procesar Matrícula 
+
+        h3 Registro de Datos 
+        ul 
+          each alumno in listaAlumnos 
+            li 
+              strong ID #{alumno.id}:
+              span #{alumno.nombre} - #{alumno.perfil}
